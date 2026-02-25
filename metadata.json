@@ -1,0 +1,5 @@
+{
+  "name": "Recycling Sarapuí",
+  "description": "Aplicativo de coleta seletiva para o município de Sarapuí / SP. Registre pontos de reciclagem e ajude o meio ambiente.",
+  "requestFramePermissions": ["geolocation"]
+}
